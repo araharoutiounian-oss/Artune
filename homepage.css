@@ -258,6 +258,13 @@
 .collective-home .home-work-copy h3 {
   font-size: 1.55rem;
 }
+.collective-home .home-work-copy h4 {
+  margin: 20px 0 0;
+  color: var(--deep-teal);
+  font-size: 1.05rem;
+  line-height: 1.45;
+  letter-spacing: 0;
+}
 .collective-home .home-work-benefit {
   margin-block: 18px 8px;
   color: var(--deep-teal);
