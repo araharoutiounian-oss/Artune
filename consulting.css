@@ -75,6 +75,13 @@
 .consulting-leadership { background: #eef4f1; }
 .practice-page .service-title { font-size: 2rem; line-height: 1.2; }
 .catalog-page .page-hero h1 { font-size: 3rem; line-height: 1.15; }
+.catalog-page .course-layout { grid-template-columns: minmax(0, 1fr); max-width: 760px; margin-inline: auto; }
+.consulting-endorsement { background: #fff; border-block: 1px solid #c4d3ce; }
+.consulting-endorsement figure { max-width: 960px; margin: 0; }
+.consulting-endorsement blockquote { margin: 0 0 26px; padding-left: 28px; border-left: 3px solid #b18733; }
+.practice-page .consulting-endorsement blockquote p { color: #00494d; font-size: 1.15rem; line-height: 1.8; }
+.consulting-endorsement figcaption { display: grid; gap: 6px; padding-left: 31px; line-height: 1.5; color: #35494a; }
+.consulting-endorsement figcaption strong { color: #00494d; }
 @media (max-width: 900px) {
   .school-category-nav { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .school-process-grid { grid-template-columns: 1fr; gap: 16px; }
