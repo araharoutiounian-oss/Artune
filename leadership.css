@@ -23,11 +23,15 @@
 .leadership-facilitation-types h3 { margin: 0 0 16px; }
 .leadership-gathering-outcomes { margin-top: 30px; max-width: 860px; }
 .leadership-focused { background: #eef4f1; scroll-margin-top: 100px; }
+.leadership-consultation-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; margin-top: 32px; }
+.leadership-consultation { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; border-top: 2px solid #006267; padding-top: 24px; }
+.leadership-consultation .service-title { margin: 0 0 24px; }
 .leadership-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; }
 .leadership-ara { background: #fff; }
 .leadership-ara-grid { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 40px; align-items: center; }
 .leadership-ara-grid img { width: 180px; height: 216px; object-fit: cover; object-position: center 30%; border-radius: 6px; }
 @media (max-width: 800px) {
+  .leadership-consultation-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
   .leadership-two-column, .leadership-facilitation-types { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .leadership-hero { padding: 40px 20px; }
   .leadership-ara-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }

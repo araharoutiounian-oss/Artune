@@ -73,6 +73,8 @@
 .consulting-school-grid img, .events-reset img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; }
 .events-reset { background: #eef4f1; }
 .consulting-leadership { background: #eef4f1; }
+.consulting-wellness { background: #eef4f1; }
+.consulting-wellness p { max-width: 800px; }
 .practice-page .service-title { font-size: 2rem; line-height: 1.2; }
 .catalog-page .page-hero h1 { font-size: 3rem; line-height: 1.15; }
 .catalog-page .course-layout { grid-template-columns: minmax(0, 1fr); max-width: 760px; margin-inline: auto; }
