@@ -75,6 +75,17 @@
 .consulting-leadership { background: #eef4f1; }
 .consulting-wellness { background: #eef4f1; }
 .training-section { background: #eef4f1; }
+.training-hero-links { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 28px; }
+.catalog-page #professional-training, .catalog-page #online-course { scroll-margin-top: 100px; }
+.practice-page .training-section h2 { font-size: 2.6rem; }
+.practice-page .training-lead { color: #00494d; font-size: 1.25rem; font-weight: 650; max-width: 850px; }
+.practice-page .training-section .offering-group h3 { padding-top: 20px; border-top: 3px solid #b18733; font-size: 1.5rem; }
+.training-section .offering-detail > summary { font-size: 1.1rem; }
+@media (max-width: 640px) {
+  .practice-page .training-section h2 { font-size: 1.85rem; }
+  .practice-page .training-section .offering-group h3 { font-size: 1.35rem; }
+  .training-hero-links { align-items: flex-start; flex-direction: column; }
+}
 .offering-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-block: 36px; }
 .offering-group { min-width: 0; }
 .practice-page .offering-group h3 { font-size: 1.3rem; margin: 0 0 20px; }
