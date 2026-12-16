@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Insights | Artune</title>
+    <meta name="description" content="Articles, workbooks, reflective practices, and videos from The Artune Collective." />
+    <script>
+      (() => {
+        const recoverStyles = link => {
+          if (!(link instanceof HTMLLinkElement) || link.rel !== 'stylesheet' || link.dataset.retryPending) return;
+          if (new URL(link.href).origin !== location.origin) return;
+          try { if (link.sheet && link.sheet.cssRules.length) return; } catch {}
+          const attempt = Number(link.dataset.styleRetry || 0);
+          if (attempt >= 2) return;
+          link.dataset.styleRetry = String(attempt + 1);
+          link.dataset.retryPending = 'true';
+          setTimeout(() => {
+            const url = new URL(link.href);
+            url.searchParams.set('style_retry', Date.now() + '-' + attempt);
+            delete link.dataset.retryPending;
+            link.href = url.href;
+          }, 250 * (attempt + 1));
+        };
+        document.addEventListener('load', event => recoverStyles(event.target), true);
+        document.addEventListener('error', event => recoverStyles(event.target), true);
+        document.addEventListener('DOMContentLoaded', () => {
+          document.querySelectorAll('link[rel="stylesheet"]').forEach(recoverStyles);
+        });
+      })();
+    </script>
+    <link rel="stylesheet" href="../styles.css?v=55" />
+    <link rel="stylesheet" href="../navigation.css?v=55" />
+    <link rel="stylesheet" href="../consulting.css?v=55" />
+    <link rel="stylesheet" href="../insights.css?v=55" />
+    <script defer src="../analytics.js?v=55"></script>
+    <script defer src="../navigation.js?v=55"></script>
+  </head>
+  <body class="practice-page insights-page">
+    <header class="site-header" data-site-header>
+      <a class="brand" href="/" aria-label="Artune home"><img src="../assets/artune-symbol.png" alt="" width="46" height="46" /><span>Artune</span></a>
+      <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+        <a href="/">Home</a><details class="offerings-menu">
+          <summary>Offerings</summary>
+          <div class="offerings-submenu">
+            <a href="/learning/">Personal &amp; Professional Development</a>
+            <a href="/consulting/">Consulting &amp; Coaching</a>
+            <a href="/events/">Events</a>
+          </div>
+        </details><a href="/creators/">Our Practice</a><a href="/insights/" aria-current="page">Insights</a><a href="/about/">About</a><a href="/contact/">Contact</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false"><span class="menu-toggle-lines" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+    </header>
+    <main>
+      <section class="practice-heading">
+        <div class="practice-container">
+          <p class="practice-eyebrow">The Artune Collective</p>
+          <h1>Insights</h1>
+          <p>Perspectives on people, practice, and the systems we share.</p>
+          <nav class="insights-categories" aria-label="Insight categories">
+            <a href="#articles">Articles</a>
+            <a href="#resources">Workbooks &amp; Resources</a>
+            <a href="#videos">Videos</a>
+          </nav>
+        </div>
+      </section>
+      <section class="practice-section insights-resources" id="resources" aria-labelledby="resources-title">
+        <div class="practice-container">
+          <h2 id="resources-title">Workbooks &amp; Resources</h2>
+          <article class="insight-resource" aria-labelledby="esti-title">
+            <img src="../assets/artune-fractal-learning.png" width="1536" height="1024" alt="Artune fractal artwork in teal and gold" loading="lazy" />
+            <div>
+              <p class="practice-eyebrow">Free reflective practice</p>
+              <h3 id="esti-title">The ESTI Check-In</h3>
+              <p class="insight-subtitle">A 60-Second Practice for Facilitators</p>
+              <p>Pause to notice your emotions, sensations, thoughts, and impulses. This brief check-in offers a way to bring your internal experience into awareness before choosing how to respond.</p>
+              <a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeZPqgXdHSEKHjWHxdz5SuDlG4Jfb1SbJ3ICWplIxhhoCm9hA/viewform" target="_blank" rel="noopener noreferrer">Get the Free ESTI Check-In <span class="sr-only">(opens in a new tab)</span></a>
+              <p class="insight-delivery">Delivered by email after you enter your name and email address. Updates are optional.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="practice-section insights-library" aria-label="Articles and videos">
+        <div class="practice-container insights-library-grid">
+          <section id="articles" aria-labelledby="articles-title">
+            <h2 id="articles-title">Articles</h2>
+            <p class="insights-empty">No articles published yet.</p>
+          </section>
+          <section id="videos" aria-labelledby="videos-title">
+            <h2 id="videos-title">Videos</h2>
+            <p class="insights-empty">No videos published yet.</p>
+          </section>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><img src="../assets/artune-symbol.png" alt="" width="46" height="46" /><div><strong>Artune</strong><span>Learn. Lead. Transform.</span><a href="mailto:admin@artune.net">admin@artune.net</a><span>&copy; 2026 Artune. All rights reserved.</span></div></footer>
+</body>
+</html>

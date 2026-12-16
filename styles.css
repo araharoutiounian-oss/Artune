@@ -1438,6 +1438,8 @@ p {
   background: var(--white);
 }
 
+.enrollment-grid-single { grid-template-columns: minmax(0, 1fr); }
+
 .enrollment-option h3 {
   font-size: 1.5rem;
 }
