@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>People Make Patterns: Learning to See Human Systems | Artune Insights</title>
+    <meta name="description" content="Explore how everyday interactions, feedback, and expectations create recurring patterns, and how our own responses can help sustain the situations we want to change." />
+    <script>
+      (() => {
+        const recoverStyles = link => {
+          if (!(link instanceof HTMLLinkElement) || link.rel !== 'stylesheet' || link.dataset.retryPending) return;
+          if (new URL(link.href).origin !== location.origin) return;
+          try { if (link.sheet && link.sheet.cssRules.length) return; } catch {}
+          const attempt = Number(link.dataset.styleRetry || 0);
+          if (attempt >= 2) return;
+          link.dataset.styleRetry = String(attempt + 1);
+          link.dataset.retryPending = 'true';
+          setTimeout(() => {
+            const url = new URL(link.href);
+            url.searchParams.set('style_retry', Date.now() + '-' + attempt);
+            delete link.dataset.retryPending;
+            link.href = url.href;
+          }, 250 * (attempt + 1));
+        };
+        document.addEventListener('load', event => recoverStyles(event.target), true);
+        document.addEventListener('error', event => recoverStyles(event.target), true);
+        document.addEventListener('DOMContentLoaded', () => {
+          document.querySelectorAll('link[rel="stylesheet"]').forEach(recoverStyles);
+        });
+      })();
+    </script>
+    <link rel="stylesheet" href="../../styles.css?v=56" />
+    <link rel="stylesheet" href="../../navigation.css?v=55" />
+    <link rel="stylesheet" href="../../consulting.css?v=55" />
+    <link rel="stylesheet" href="../../insights.css?v=60" />
+    <script defer src="../../analytics.js?v=55"></script>
+    <script defer src="../../navigation.js?v=55"></script>
+    <link rel="canonical" href="https://artune.net/insights/people-make-patterns/" />
+    <meta property="og:title" content="People Make Patterns: Learning to See Human Systems" />
+    <meta property="og:description" content="How might our efforts to change a system contribute to the persistence of the patterns we want to change?" />
+    <meta property="og:type" content="article" />
+    <meta property="og:image" content="https://artune.net/assets/people-make-patterns-cover.webp" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"People Make Patterns: Learning to See Human Systems","description":"Explore emergence, feedback, and our own participation in recurring patterns in groups and organizations.","mainEntityOfPage":"https://artune.net/insights/people-make-patterns/","articleSection":"Applied Human Systems","keywords":["Human Systems","Emergence","Feedback","Group Dynamics","Organizational Development"],"author":{"@type":"Person","name":"Ara Haroutiounian, MS","url":"https://artune.net/creators/#ara-name"},"publisher":{"@type":"Organization","name":"The Artune Collective","url":"https://artune.net/"},"image":"https://artune.net/assets/people-make-patterns-cover.webp"}</script>
+  </head>
+  <body class="practice-page article-page">
+    <header class="site-header" data-site-header>
+      <a class="brand" href="/" aria-label="Artune home"><img src="../../assets/artune-symbol.png" alt="" width="46" height="46" /><span>Artune</span></a>
+      <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+        <a href="/">Home</a><details class="offerings-menu">
+          <summary>Offerings</summary>
+          <div class="offerings-submenu">
+            <a href="/learning/">Personal &amp; Professional Development</a>
+            <a href="/consulting/">Consulting &amp; Coaching</a>
+            <a href="/events/">Events</a>
+          </div>
+        </details><a href="/creators/">Our Practice</a><a href="/insights/" aria-current="page">Insights</a><a href="/about/">About</a><a href="/contact/">Contact</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false"><span class="menu-toggle-lines" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+    </header>
+    <main>
+      <article aria-labelledby="article-title">
+        <header class="article-header">
+          <div class="article-header-inner">
+            <a class="practice-text-link" href="/insights/#articles">All Insights</a>
+            <p class="practice-eyebrow">Applied Human Systems | Foundations</p>
+            <h1 id="article-title">People Make Patterns</h1>
+            <p class="article-deck">Learning to See Human Systems</p>
+            <p class="article-byline">By <a href="/creators/#ara-name">Ara Haroutiounian, MS</a><span>10-12 min read</span></p>
+            <a class="practice-text-link" href="#workbook">Get the free companion workbook</a>
+          </div>
+        </header>
+        <div class="article-reading">
+          <details class="article-contents">
+            <summary>In this article</summary>
+            <ol>
+              <li><a href="#remember-the-shortage">Remember the Toilet Paper Shortage?</a></li>
+              <li><a href="#who-was-hoarding">Who Was Hoarding All the Toilet Paper?</a></li>
+              <li><a href="#conditions-we-respond-to">How We Create the Conditions We Respond To</a></li>
+              <li><a href="#emergence">What Can We Learn from 300 Shoppers?</a></li>
+              <li><a href="#feedback">When the Consequences Become the Causes</a></li>
+              <li><a href="#expectations">How Expectations Shape Behavior</a></li>
+              <li><a href="#attribution">Why We Find People Such Compelling Explanations</a></li>
+              <li><a href="#leadership-team">Consider a Leadership Team</a></li>
+              <li><a href="#what-is-happening">What Is Happening Here?</a></li>
+              <li><a href="#intervention">A Question of Intervention</a></li>
+              <li><a href="#observe">An Invitation to Observe</a></li>
+              <li><a href="#learning-to-see">Learning to See Human Systems</a></li>
+              <li><a href="#recognizing-a-pattern">Recognizing a Pattern as It Emerges</a></li>
+            </ol>
+          </details>
+          <div class="article-copy">
+            <h2 id="remember-the-shortage">Remember the Toilet Paper Shortage?</h2>
+            <p>Do you remember trying to purchase toilet paper during the early days of the COVID-19 pandemic?</p>
+            <p>Of all the things we might have anticipated becoming scarce during a global health crisis, toilet paper was a somewhat curious one.</p>
+            <p>Almost overnight, photographs of empty supermarket shelves began circulating on social media. People shared information about which stores had recently received shipments. Retailers imposed purchasing limits. News organizations reported on incidents of shoppers fighting over the remaining supplies.</p>
+            <p>Perhaps you remember finding yourself standing in a supermarket aisle, wondering whether you should purchase an additional package of toilet paper.</p>
+            <p>You may have had plenty at home.</p>
+            <p>But what if there wasn't any when you actually needed it?</p>
+            <p>And given the uncertainty about how long we might be confined to our homes, wasn't it reasonably prudent to have a little extra?</p>
+            <p>You might even have found yourself mildly irritated with the people who were hoarding toilet paper as you reached for an additional package yourself.</p>
+            <figure class="article-figure article-figure-comic">
+              <img src="../../assets/patterns-shopping-comic.webp" width="1122" height="1402" alt="A shopper thinks she has plenty of toilet paper at home, buys an extra package after seeing empty shelves, and prompts the next shopper to wonder whether to do the same." loading="lazy" />
+              <figcaption>A decision that feels prudent to one shopper also communicates something to the next.</figcaption>
+            </figure>
+            <h2 id="who-was-hoarding">Who Was Hoarding All the Toilet Paper?</h2>
+            <p>There is something quite interesting about this last possibility.</p>
+            <p>One of the explanations that emerged fairly quickly was that the selfish and irrational behavior of some people was creating shortages for everyone else.</p>
+            <p>It was a perfectly plausible explanation. But was it accurate?</p>
+            <p>In a 2021 study published in <em>Fiscal Studies</em>, economists Martin O'Connell, &Aacute;ureo de Paula, and Kate Smith examined household purchasing data in Great Britain during the first wave of the COVID-19 pandemic.</p>
+            <p>In the four weeks preceding the first lockdown, demand for toilet paper increased by 45% compared with the same period the previous year.</p>
+            <p>What was particularly interesting was what accounted for the increase in demand.</p>
+            <p>Across the 30 product categories that experienced increases in demand of more than 25%, the researchers found that, on average, approximately 70% of the increase was attributable to an increase in the frequency with which households purchased these products. Much of this reflected more households than usual purchasing them during the same period.</p>
+            <p>The remaining 30% was attributable to increases in the quantities purchased on individual shopping occasions.</p>
+            <p>In other words, much of what appeared to be widespread hoarding could be explained by relatively modest changes in the purchasing behavior of a great many people.</p>
+            <p><a href="https://ifs.org.uk/news/pre-lockdown-panic-buying-involved-many-more-households-usual-buying-storable-groceries" target="_blank" rel="noopener noreferrer">Read the Institute for Fiscal Studies findings<span class="sr-only"> (opens in a new tab)</span></a></p>
+            <h2 id="conditions-we-respond-to">How We Create the Conditions We Respond To</h2>
+            <p>Consider a simplified example.</p>
+            <p>Imagine that 300 households each purchase one package of toilet paper every three weeks. Under ordinary circumstances, their purchases are distributed relatively evenly over that period, resulting in demand for approximately 100 packages each week.</p>
+            <p>Now imagine that, concerned about the possibility of a shortage, all 300 households decide to purchase their next package this week.</p>
+            <blockquote><p>Demand increases by 200%.</p></blockquote>
+            <p>Not a single household has purchased more toilet paper than it ordinarily would in a single shopping trip.</p>
+            <p>Yet a store stocked to meet ordinary weekly demand would quickly run out. And anyone arriving at the store the following day encounters compelling evidence that there is, indeed, a shortage of toilet paper.</p>
+            <p>Each person in our example may have been making a perfectly reasonable decision given their understanding of the circumstances. Collectively, however, their decisions contributed to producing the very circumstances they were attempting to protect themselves against.</p>
+            <p>There was no meeting. No centralized coordination. No agreement among shoppers about when to purchase toilet paper.</p>
+            <p>Nevertheless, a recognizable pattern of collective behavior emerged.</p>
+            <h2 id="emergence">What Can We Learn from 300 Shoppers?</h2>
+            <p>In the study of complex systems, this phenomenon is referred to as emergence.</p>
+            <p>Through the interactions of individual elements, properties and patterns develop at the level of the system that cannot be adequately understood by examining those elements in isolation.</p>
+            <p>Consider how difficult it would be to explain the empty supermarket shelves by conducting a psychological assessment of any one of our 300 shoppers.</p>
+            <p>Even conducting assessments of all 300 might leave us with an incomplete understanding of what happened.</p>
+            <p>We would also need to understand how people were responding to information about one another's behavior, how their expectations were changing, and how their collective activity was altering the circumstances in which subsequent decisions were being made.</p>
+            <p>This is one of the more remarkable characteristics of human systems.</p>
+            <blockquote><p>We participate in creating the conditions that we subsequently experience as external realities.</p></blockquote>
+            <h2 id="feedback">When the Consequences Become the Causes</h2>
+            <p>Have you ever attended an event where someone inadvertently pointed a microphone toward a loudspeaker?</p>
+            <p>You may remember the rather unpleasant sound that followed.</p>
+            <p>The microphone picks up a sound, which is amplified and transmitted through the loudspeaker. The microphone then picks up the amplified sound, which is amplified again. Under the right conditions, what began as a relatively insignificant sound rapidly develops into an ear-piercing squeal.</p>
+            <p>This is an example of a reinforcing feedback loop, also referred to as positive feedback.</p>
+            <p>The term positive describes the reinforcing nature of the process, irrespective of whether its consequences are desirable.</p>
+            <figure class="article-figure">
+              <img src="../../assets/patterns-feedback-loop.webp" width="2000" height="1360" alt="A reinforcing feedback loop: a microphone picks up sound, the PA amplifies it, a speaker plays it back, and some sound reaches the microphone again. If the signal grows on each trip, a faint sound becomes a squeal." loading="lazy" />
+              <figcaption>Feedback: the output of a process becomes an input to that same process.</figcaption>
+            </figure>
+            <h2 id="expectations">How Expectations Shape Behavior</h2>
+            <p>Something similar can happen in human systems.</p>
+            <p>Consider the sequence of events that might have unfolded during the toilet paper shortage.</p>
+            <ul>
+              <li>Reports of shortages increase people's concerns about availability.</li>
+              <li>Concerned shoppers purchase toilet paper sooner than they ordinarily would.</li>
+              <li>Retailers experience difficulty replenishing their shelves quickly enough.</li>
+              <li>Empty shelves provide further evidence that toilet paper is becoming scarce.</li>
+              <li>More people become concerned about availability.</li>
+            </ul>
+            <p>And so the process continues.</p>
+            <p>There is, however, an important difference between a microphone and a human being.</p>
+            <p>Human beings interpret their experience. We construct explanations, anticipate possible futures, attribute intentions to others, and organize our behavior around what we believe is happening.</p>
+            <p>Our interpretations become consequential because we act on them.</p>
+            <p>Sociologist Robert K. Merton described a related phenomenon in his 1948 paper, <em>The Self-Fulfilling Prophecy</em>. An initially inaccurate definition of a situation can evoke behavior that contributes to making the original interpretation true.</p>
+            <blockquote><p>In human systems, what we believe about reality can become one of the forces shaping it.</p></blockquote>
+            <h2 id="attribution">Why We Find People Such Compelling Explanations</h2>
+            <p>There is something quite remarkable about our capacity to construct explanations for other people's behavior with relatively little information available to us.</p>
+            <p>Imagine encountering someone leaving a supermarket with six large packages of toilet paper during the height of the shortage.</p>
+            <p>What might you conclude about that person?</p>
+            <p>Now imagine discovering that they were purchasing supplies for six elderly neighbors who were unable to leave their homes.</p>
+            <p>Notice how quickly your understanding of the person might change, despite having received no additional information about their observable behavior.</p>
+            <p>Social psychologists have extensively studied our tendency to overestimate the contribution of personal characteristics to other people's behavior while underestimating the influence of situational factors. This tendency is commonly referred to as the fundamental attribution error (FAE), a term introduced by Ross (1977).</p>
+            <p>Those of us who work in organizations have countless opportunities to exercise this tendency. We encounter people who appear to be:</p>
+            <ul>
+              <li>Resistant to change.</li>
+              <li>Unwilling to collaborate.</li>
+              <li>Excessively controlling.</li>
+              <li>Reluctant to assume responsibility.</li>
+              <li>Incapable of making decisions.</li>
+            </ul>
+            <p>Any of these assessments may contain some truth. The difficulty arises when our assessment of the individual becomes a sufficiently satisfying explanation that we lose interest in investigating the conditions under which the behavior occurs.</p>
+            <h2 id="leadership-team">Consider a Leadership Team</h2>
+            <p>And there is an additional complication.</p>
+            <p>We may be participating in creating those conditions ourselves.</p>
+            <p>Think of a time when you stepped in to help someone on your team make a decision.</p>
+            <p>What happened the next time a similar decision came up?</p>
+            <p>Consider how that exchange might unfold over time between two members of a leadership team.</p>
+            <p>Maya is the chief operating officer of a growing organization. Daniel is one of her senior directors.</p>
+            <p>Maya has become increasingly frustrated with Daniel's reluctance to make decisions independently. Despite his considerable experience and expertise, he frequently brings decisions to her that she believes fall well within his authority.</p>
+            <p>She has spoken with him about this on several occasions.</p>
+            <p>Daniel, meanwhile, has learned from experience that decisions he makes independently are frequently revisited, modified, or reversed by Maya. On several occasions, he has found himself having to explain those reversals to members of his team.</p>
+            <p>He has become increasingly inclined to consult Maya before making consequential decisions.</p>
+            <p>Maya experiences these consultations as further evidence of Daniel's difficulty exercising judgment. Concerned about his capacity to manage independently, she begins involving herself more closely in his work.</p>
+            <p>Daniel becomes increasingly cautious.</p>
+            <h2 id="what-is-happening">What Is Happening Here?</h2>
+            <p>From Maya's perspective, her increased involvement is a response to Daniel's reluctance to exercise authority.</p>
+            <p>From Daniel's perspective, his reluctance to exercise authority is a response to Maya's increased involvement.</p>
+            <p>Both may be providing accurate accounts of their experience.</p>
+            <p>Notice, however, what becomes visible when we consider their accounts together.</p>
+            <blockquote><p>Maya's attempts to compensate for Daniel's lack of independence may be contributing to its development. Daniel's attempts to manage the consequences of Maya's involvement may be encouraging more of it.</p></blockquote>
+            <p>Over time, each person accumulates increasingly compelling evidence that their assessment of the other is correct.</p>
+            <p>And each becomes increasingly invested in behavior that sustains the pattern.</p>
+            <h2 id="intervention">A Question of Intervention</h2>
+            <p>Imagine that you have been asked to help address this situation.</p>
+            <p>If you accept Maya's explanation, you might recommend executive coaching for Daniel, a leadership development program, or an assessment of his decision-making capabilities.</p>
+            <p>If you accept Daniel's explanation, you might recommend that Maya develop her delegation skills or examine her need for control.</p>
+            <p>A systems perspective introduces additional possibilities for inquiry.</p>
+            <ul>
+              <li>How is decision-making authority formally distributed between Maya and Daniel?</li>
+              <li>What happens when Daniel exercises that authority in ways that differ from Maya's preferences?</li>
+              <li>What organizational pressures might make it difficult for Maya to tolerate decisions she would have made differently?</li>
+              <li>How have their respective attempts to manage these difficulties contributed to the development of their relationship?</li>
+            </ul>
+            <p>These questions have considerable implications for how we understand the problem, where we locate opportunities for change, and how we invest in developing organizational capabilities.</p>
+            <p>They also invite us to consider a somewhat uncomfortable possibility.</p>
+            <blockquote><p>An intervention directed exclusively at changing Daniel's behavior might inadvertently reinforce the organizational understanding that the problem resides in Daniel.</p></blockquote>
+            <h2 id="observe">An Invitation to Observe</h2>
+            <p>Those of us responsible for leadership development, organizational effectiveness, and executive decision-making would do well to consider how frequently we are invited to participate in precisely this kind of process.</p>
+            <p>Think of a recurring situation in your professional life that you find particularly frustrating. Perhaps it involves a colleague, a direct report, a leadership team, or a relationship between departments.</p>
+            <p>Choose something familiar enough that you have developed a reasonably confident explanation for why it keeps happening.</p>
+            <ol class="article-reflection">
+              <li><strong>What is the pattern?</strong><p>Describe what repeatedly happens. Try to distinguish what you have observed from what you have concluded about it.</p></li>
+              <li><strong>How have you explained it?</strong><p>What have you come to believe about the people involved? What assumptions have you made about their intentions, motivations, or capabilities?</p></li>
+              <li><strong>How does the pattern organize your behavior?</strong><p>What do you find yourself feeling, anticipating, preparing for, or doing in response? What have you learned to avoid?</p></li>
+              <li><strong>How might others experience your response?</strong><p>Imagine the situation from the perspective of someone else involved. What conclusions might they reasonably draw from your behavior? How might those conclusions influence what they do next?</p></li>
+              <li><strong>What becomes visible when you consider these responses together?</strong><p>How might the various participants' efforts to manage the situation be contributing to its persistence? What might you want to investigate before deciding how to intervene?</p></li>
+            </ol>
+            <h2 id="learning-to-see">Learning to See Human Systems</h2>
+            <p>Recognizing our participation in a pattern can be unsettling, particularly when we have devoted considerable energy to trying to change it.</p>
+            <p>It is important to distinguish participation from culpability. People occupy different positions in human systems, possess different degrees of authority, and have considerably different capacities to influence what happens. A systems perspective does not relieve anyone of responsibility for their conduct.</p>
+            <p>It does, however, invite a more sophisticated understanding of how that conduct develops, what sustains it, and what might make change possible.</p>
+            <blockquote><p>One of the more interesting difficulties associated with studying human systems is that the instrument we use to observe the system is itself a participant in it.</p></blockquote>
+            <p>We bring our own histories, assumptions, anxieties, identities, and expectations to the situations we encounter. Our interpretations influence our behavior, and our behavior influences the very phenomena we are attempting to understand.</p>
+            <h2 id="recognizing-a-pattern">Recognizing a Pattern as It Emerges</h2>
+            <p>It is one thing to recognize a pattern in retrospect, particularly when someone has taken the time to describe it for us.</p>
+            <p>It is considerably more difficult to recognize a pattern as it is emerging, while simultaneously participating in it, experiencing its emotional effects, and feeling compelled to respond.</p>
+            <p>Imagine Maya recognizing, in the very moment she feels the impulse to take over a decision, that she may be participating in the development of the dependency she finds so frustrating.</p>
+            <p>What might become possible in that moment?</p>
+            <p>Developing this capacity is central to the practice of working with human systems. It involves learning to attend to multiple levels of experience, tolerate uncertainty, examine our own participation, and exercise judgment about when and how to intervene.</p>
+            <p>These capacities can be developed.</p>
+            <p>For those of us whose professional responsibilities include helping people and organizations change, there is a particularly consequential question worth carrying forward.</p>
+            <blockquote><p>How might our efforts to change a system be contributing to the persistence of the very patterns we are attempting to change?</p></blockquote>
+            <h2 id="continuing-the-inquiry">Continuing the Inquiry</h2>
+            <p>Understanding how human systems operate is the beginning of developing the capacity to work with them.</p>
+            <p>My work with leaders, practitioners, and organizations focuses on developing the ability to notice, make sense of, and respond to the dynamics that emerge in groups and organizations.</p>
+            <p>If something in this article has prompted you to reconsider a situation in your own work, I'd welcome a conversation.</p>
+            <p><a class="practice-text-link" href="https://Artune.freshlearn.com/checkout/Coaching/99" target="_blank" rel="noopener noreferrer">Start a conversation about your needs<span class="sr-only"> (opens in a new tab)</span></a></p>
+            <div class="article-references" aria-labelledby="references-title">
+              <h2 id="references-title">References</h2>
+              <p>Merton, R. K. (1948). The self-fulfilling prophecy. <em>The Antioch Review, 8</em>(2), 193-210.</p>
+              <p>O'Connell, M., de Paula, &Aacute;., &amp; Smith, K. (2021). <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8209877/" target="_blank" rel="noopener noreferrer">Preparing for a pandemic: Spending dynamics and panic buying during the COVID-19 first wave<span class="sr-only"> (opens in a new tab)</span></a>. <em>Fiscal Studies, 42</em>(2), 249-264.</p>
+              <p>Ross, L. (1977). The intuitive psychologist and his shortcomings: Distortions in the attribution process. In L. Berkowitz (Ed.), <em>Advances in experimental social psychology</em> (Vol. 10, pp. 173-220). Academic Press.</p>
+            </div>
+          </div>
+        </div>
+        <section class="article-workbook practice-section" id="workbook" aria-labelledby="workbook-title">
+          <div class="practice-container article-workbook-inner">
+            <img src="../../assets/people-make-patterns-cover.webp" width="619" height="800" alt="Cover of People Make Patterns: Learning to See Human Systems" loading="lazy" />
+            <div>
+              <p class="practice-eyebrow">Put these ideas into practice</p>
+              <h2 id="workbook-title">Get the Free Companion Workbook</h2>
+              <p>Bring these ideas into your own work with <em>People Make Patterns: Learning to See Human Systems</em>, a 16-page workbook from the Applied Human Systems Foundations series.</p>
+              <ul>
+                <li>The article's concepts and illustrations in a PDF you can keep and share.</li>
+                <li>A leadership-team case exploring how a pattern develops between people.</li>
+                <li>Five fillable reflection prompts for examining a recurring situation in your own practice.</li>
+              </ul>
+              <a class="button primary patterns-workbook-link" href="https://docs.google.com/forms/d/e/1FAIpQLSepc0ztXnDiORawWJj0THYbjjuH4mzKHBXUd2mJOnHi9la30Q/viewform" target="_blank" rel="noopener noreferrer">Email Me the Free Workbook<span class="sr-only"> (opens in a new tab)</span></a>
+              <p class="resource-privacy">Enter your name and email in the Google form. The fillable PDF is sent as an attachment from admin@artune.net. Artune updates are optional.</p>
+              <p class="resource-privacy">Cover photograph: <a href="https://commons.wikimedia.org/wiki/File:Halifax,_Canada_-_Empty_shelves_with_no_toilet_paper.jpg" target="_blank" rel="noopener noreferrer">Empty shelves with no toilet paper, Halifax, Canada</a> by Indrid__Cold, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>. Shown within the workbook cover.</p>
+            </div>
+          </div>
+        </section>
+        <section class="article-author practice-section" aria-labelledby="author-title">
+          <div class="practice-container article-author-inner">
+            <img src="../../assets/ara-haroutiounian-2026.jpg" width="120" height="150" alt="Ara Haroutiounian" loading="lazy" />
+            <div>
+              <h2 id="author-title">About the Author</h2>
+              <p>Ara Haroutiounian, MS, is a facilitator, organizational development consultant, executive coach, educator, and co-founder of Artune, Inc. He directed two Group Relations Conferences at UCLA and served on the GREX board for more than a decade, including four years as vice president. He taught graduate students at William James College for 13 years and currently teaches psychology at California State University, Dominguez Hills. His writing and practitioner training draw on psychology, neuroscience, and systems psychodynamics to help leaders and practitioners understand how authority, identity, and group dynamics shape their work and decide how to respond.</p>
+              <a class="practice-text-link" href="/creators/#ara-name">More about Ara</a>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer"><img src="../../assets/artune-symbol.png" alt="" width="46" height="46" /><div><strong>Artune</strong><span>Learn. Lead. Transform.</span><a href="mailto:admin@artune.net">admin@artune.net</a><span>&copy; 2026 Artune. All rights reserved.</span></div></footer>
+  </body>
+</html>
