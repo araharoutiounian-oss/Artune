@@ -54,6 +54,8 @@ contact/
 courses/
 practice/
 journal/
+insights/
+insights.css
 .nojekyll
 CNAME
 README.md
@@ -83,3 +85,5 @@ artune.net
 - Offerings has three categories: Personal & Professional Development, Consulting & Coaching, and Events.
 - School consulting inquiries use `/contact/` until a dedicated booking link is available.
 - Event dates and booking links can be added when confirmed; no dates are currently advertised.
+- The Insights page includes the Leadership workbook, People Make Patterns, and ESTI Check-In. Their buttons open Google Forms; the original PDFs stay private in Google Drive and are emailed by the existing Apps Script project.
+- Do not upload private PDFs, lead lists, resource setup folders, or Apps Script source files into this public repository.
